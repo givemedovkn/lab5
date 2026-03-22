@@ -12,7 +12,7 @@
 Новое число 
 
 ### Тестирование
-*Скриншоты результата работы программы 
+![test1](https://github.com/givemedovkn/lab5/blob/main/img/test1.png)
 
 # Задание 2
 
@@ -23,7 +23,7 @@
 
 
 ### Тестирование
-*Скриншоты результата работы программы
+![test2](https://github.com/givemedovkn/lab5/blob/main/img/test2.png)
 
 # Задание 3
 
@@ -34,7 +34,7 @@
 
 
 ### Тестирование
-*Скриншоты результата работы программы
+![test3](https://github.com/givemedovkn/lab5/blob/main/img/test3.png)
 
 # Задание 4
 
@@ -45,5 +45,5 @@
 
 
 ### Тестирование
-*Скриншоты результата работы программы
+![test4](https://github.com/givemedovkn/lab5/blob/main/img/test4.png)
 
